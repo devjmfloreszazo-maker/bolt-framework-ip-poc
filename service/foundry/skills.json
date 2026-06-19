@@ -1,0 +1,414 @@
+{
+  "_nota": "Catalogo de skills (IP de Avanade). Generado por build-skills.py desde bolt-framework-v2 (.github/skills metodologia + .boltf/available-skills stack). Las skills viven SOLO en Foundry (service/foundry/skills/<name>/ via deploy-foundry-skills.py + toolbox); el MCP no las sirve, solo delega tareas.",
+  "count": 51,
+  "skills": [
+    {
+      "name": "bolt-adr",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-bolt-adr",
+      "description": "Create Architecture Decision Records (ADRs) using MADR (Markdown Any Decision Records) format for documenting architectural decisions. Use when choosing frameworks, databases, design patterns, or any significant technical decisions. Triggers => 'ADR', 'architecture decision', 'decision record', 'MADR', 'document decision', 'why did we choose', 'technical decision', 'architecture choice', 'decision log', 'document architecture', 'design decision'.",
+      "has_assets": true
+    },
+    {
+      "name": "bolt-branch-management",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-bolt-branch-management",
+      "description": "Bolt micro-iteration branching pattern with feature/bolt hierarchy (feature/XXX-name/bolt-N). MANDATORY before implementing any Bolt iteration. Use before creating feature branches or managing Bolt branch workflows. Triggers => 'create bolt branch', 'branch pattern', 'feature branch Bolt', 'bolt iteration branch', 'micro-iteration workflow', 'bolt hierarchy', 'branch naming Bolt', 'feature/bolt pattern'. Required for each Bolt iteration.",
+      "has_assets": false
+    },
+    {
+      "name": "bolt-constitution-driven-development",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-bolt-constitution-driven-development",
+      "description": "Constitution-Driven Development where constitution serves as project DNA, directive hierarchy, and AI agent governance. Use when initializing Bolt projects, defining project constraints, establishing tech stack rules, or creating AI agent guidelines. Triggers: 'constitution', 'project DNA', 'constraints', 'tech stack rules', 'directive hierarchy', 'agent governance', 'project standards', 'constitution article', 'define project rules', 'project law'.",
+      "has_assets": false
+    },
+    {
+      "name": "bolt-datamodel-diagramer",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/bolt-datamodel-diagramer",
+      "description": "Translate, generate, and document data models as Mermaid diagrams for Bolt Framework DDD projects. ALWAYS use when the user asks to visualize, translate, diagram, or document: DDD Context Maps, bounded contexts, domain aggregates, entity relationships, data models, value objects, domain events, or any ASCII/text-based model representation. Triggers: 'translate into mermaid', 'document data model', 'draw context map', 'diagram bounded contexts', 'visualize domain model', 'entity diagram', 'model to mermaid', 'DDD diagram', 'data model documentation', 'generate ER diagram', 'domain class diagram'.",
+      "has_assets": true
+    },
+    {
+      "name": "bolt-framework",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/bolt-framework",
+      "description": "Bolt Framework methodology with 6 lifecycle phases (INCEPTION, DISCOVERY, CONSTRUCTION, TRANSITION, PRODUCTION, RETIREMENT) and Bolt micro-iterations. ALWAYS use when orchestrating Bolt projects, managing lifecycle phases, implementing features, or following Bolt methodology. Triggers => 'Bolt Framework', 'lifecycle phase', 'micro-iteration', 'constitution', 'feature spec', 'Bolt workflow', 'inception', 'discovery', 'construction', 'quality gates'. This is the PRIMARY skill for Bolt Framework projects.",
+      "has_assets": true
+    },
+    {
+      "name": "bolt-quality-gates",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-bolt-quality-gates",
+      "description": "Per-Bolt quality gates with code coverage, mutation testing, and linting thresholds. MANDATORY at the end of every Bolt iteration - no PR merge without passing gates. Use for enforcing quality standards, checking coverage, running mutation tests, or validating linting. Triggers => 'quality gates', 'coverage threshold', 'mutation testing', 'lint check', 'quality check', 'gate validation', 'Bolt gates', 'enforce quality'. NON-OPTIONAL checkpoint.",
+      "has_assets": false
+    },
+    {
+      "name": "bolt-setup-constitution",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-bolt-setup-constitution",
+      "description": "Step 2 of Bolt Framework initialization - scope-based provisioning engine. Processes separate constitution files per scope, creates per-scope refinement YAMLs, and merges all decisions at the end. Use when provisioning files, initializing Bolt, scope provisioning, second init step, or resuming interrupted refinement.",
+      "has_assets": true
+    },
+    {
+      "name": "bolt-testing-discipline",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-bolt-testing-discipline",
+      "description": "Testing pyramid, TDD/BDD decision matrix, and coverage-first approach for Bolt Framework testing discipline. Use when generating test suites, deciding between TDD/BDD, implementing testing strategies, or ensuring test coverage. Triggers => 'testing pyramid', 'TDD' or 'BDD', 'test strategy', 'coverage first', 'unit vs integration tests', 'testing discipline', 'test approach', 'test suite design', 'testing methodology Bolt', '70-20-10 split'.",
+      "has_assets": false
+    },
+    {
+      "name": "markdown-formatting",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/markdown-formatting",
+      "description": "When creating, updating or editing Markdown files this skill ensures consistent formatting and adherence to Bolt Framework conventions additionally it will use good practices for readability and maintainability in Markdown files.",
+      "has_assets": true
+    },
+    {
+      "name": "skill-creator",
+      "family": "methodology",
+      "category": "bolt",
+      "source": "bolt-framework-v2/.github/skills/skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "has_assets": true
+    },
+    {
+      "name": "angular-primeng-frontend",
+      "family": "stack",
+      "category": "angular",
+      "source": "bolt-framework-v2/.boltf/available-skills/angular/angular-primeng-frontend",
+      "description": "Angular 20 + PrimeNG 18 frontend development with standalone components, signals, typed forms, modern control flow (@if, @for), and inject() pattern. Use when developing Angular apps with PrimeNG, implementing Angular components, configuring PrimeNG themes, or building enterprise Angular UIs. Triggers => \"Angular\", \"PrimeNG\", \"Angular 20\", \"p-button\", \"PrimeNG component\", \"Angular forms\", \"Angular routing\", \"standalone component\", \"ng generate\", \"signals Angular\".",
+      "has_assets": false
+    },
+    {
+      "name": "aspire-bolt-aspire-orchestration",
+      "family": "stack",
+      "category": "aspire",
+      "source": "bolt-framework-v2/.boltf/available-skills/aspire/skill-bolt-aspire-orchestration",
+      "description": ".NET Aspire AppHost orchestration pattern for distributed multi-service .NET applications. Covers service discovery (https+http:// resolution), ServiceDefaults project (OpenTelemetry, health checks, resilience), observability dashboard, and multi-service coordination. Use when setting up Aspire, orchestrating microservices, configuring service discovery. Triggers => \"Aspire orchestration\", \"AppHost\", \"distributed .NET\", \"Aspire project\", \"service discovery\", \"microservices .NET\", \"Aspire dashboard\", \"multi-service app\".",
+      "has_assets": false
+    },
+    {
+      "name": "aspire-opentelemetry-frontend",
+      "family": "stack",
+      "category": "aspire",
+      "source": "bolt-framework-v2/.boltf/available-skills/aspire/skill-aspire-opentelemetry-frontend",
+      "description": "OpenTelemetry instrumentation for frontend apps (Angular/React/Vue) with .NET Aspire dashboard integration for distributed tracing. Use when adding telemetry to frontend, instrumenting browser apps, or connecting frontend traces to Aspire dashboard. Triggers => \"OpenTelemetry frontend\", \"Aspire dashboard frontend\", \"frontend tracing\", \"instrument Angular\", \"instrument React\", \"browser telemetry\", \"E2E observability\", \"distributed tracing frontend\", \"OTLP browser\".",
+      "has_assets": true
+    },
+    {
+      "name": "azdo-pipeline-templates",
+      "family": "stack",
+      "category": "azdo",
+      "source": "bolt-framework-v2/.boltf/available-skills/azdo/skill-azdo-pipeline-templates",
+      "description": "Create Azure DevOps Pipelines templates for Azure-oriented application and infrastructure delivery. Use when Article XI selects Azure DevOps Pipelines, when you need multi-stage YAML, environments and approvals, service connections or workload identity, or when translating quality gates into `azure-pipelines.yml`. Critical because Azure DevOps-specific pipeline design should live in a dedicated provider skill instead of being embedded in the CI/CD orchestrator.",
+      "has_assets": true
+    },
+    {
+      "name": "azdo-sync",
+      "family": "stack",
+      "category": "azdo",
+      "source": "bolt-framework-v2/.boltf/available-skills/azdo/azdo-sync",
+      "description": "Bidirectional sync between Bolt Framework specs/ and Azure DevOps work items including Features, User Stories, and Tasks. Use when syncing specifications to Azure DevOps backlog, pushing features to AzDO, or pulling work items to local specs. Triggers => \"sync Azure DevOps\", \"push to AzDO\", \"backlog sync\", \"work item sync\", \"feature to Azure DevOps\", \"specs to work items\", \"AzDO integration\", \"import from AzDO\", \"bidirectional sync\".",
+      "has_assets": true
+    },
+    {
+      "name": "azdo-wiki",
+      "family": "stack",
+      "category": "azdo",
+      "source": "bolt-framework-v2/.boltf/available-skills/azdo/azdo-wiki",
+      "description": "Synchronize project documentation from docs/ folder to Azure DevOps wiki with automatic Mermaid diagram conversion to SVG. Use when publishing to Azure DevOps wiki, syncing documentation, or converting Mermaid to SVG for Azure DevOps. Triggers => \"Azure DevOps wiki\", \"AzDO wiki\", \"publish docs\", \"sync wiki\", \"Mermaid to SVG\", \"wiki publish\", \"documentation sync Azure DevOps\", \"convert diagrams\", \"wiki navigation\".",
+      "has_assets": true
+    },
+    {
+      "name": "azure-architect-diagramer",
+      "family": "stack",
+      "category": "azure",
+      "source": "bolt-framework-v2/.boltf/available-skills/azure/architect-diagramer",
+      "description": "Create Mermaid diagrams for architecture documentation including architecture diagrams (C4 model preferred), application diagrams, and flow diagrams. Saves diagrams to docs/diagrams/. Use when creating architecture diagram, system design, application flow, C4 diagram, technical documentation diagrams, visualize architecture, draw diagram for docs. Consider mermaid-creator for comprehensive Mermaid features.",
+      "has_assets": false
+    },
+    {
+      "name": "azure-identity-dotnet",
+      "family": "stack",
+      "category": "azure",
+      "source": "bolt-framework-v2/.boltf/available-skills/azure/azure-identity-dotnet",
+      "description": "Azure Identity SDK for .NET. Authentication library for Azure SDK clients using Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and developer credentials. Triggers: \"Azure Identity\", \"DefaultAzureCredential\", \"ManagedIdentityCredential\", \"ClientSecretCredential\", \"authentication .NET\", \"Azure auth\", \"credential chain\".",
+      "has_assets": true
+    },
+    {
+      "name": "azure-resource-visualizer",
+      "family": "stack",
+      "category": "azure",
+      "source": "bolt-framework-v2/.boltf/available-skills/azure/azure-resource-visualizer",
+      "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. Use this skill when the user asks for a diagram of their Azure resources or help in understanding how the resources relate to each other.",
+      "has_assets": true
+    },
+    {
+      "name": "azure-role-selector",
+      "family": "stack",
+      "category": "azure",
+      "source": "bolt-framework-v2/.boltf/available-skills/azure/azure-role-selector",
+      "description": "Find the right Azure RBAC role for an identity with least privilege access. Use when assigning permissions, determining roles, or implementing principle of least privilege. Triggers => \"Azure role\", \"RBAC\", \"assign permission\", \"least privilege\", \"what role for\", \"access policy Azure\", \"identity permissions\", \"contributor vs reader\", \"custom role Azure\", \"role assignment\", \"Azure permissions\", \"IAM role\".",
+      "has_assets": false
+    },
+    {
+      "name": "azure-usage",
+      "family": "stack",
+      "category": "azure",
+      "source": "bolt-framework-v2/.boltf/available-skills/azure/azure-usage",
+      "description": "Query and manage Azure resources using Azure MCP tools. ALWAYS use when listing storage accounts, managing Key Vault secrets, working with Cosmos DB, checking AKS clusters, or interacting with any Azure service via MCP. Triggers => \"query Azure\", \"list storage accounts\", \"Key Vault secret\", \"Cosmos DB\", \"AKS cluster\", \"Azure MCP\", \"Azure resource\", \"az cli alternative\", \"manage Azure\", \"Azure MCP tools\", \"query resources\".",
+      "has_assets": false
+    },
+    {
+      "name": "browser-testing-playwright-comprehensive",
+      "family": "stack",
+      "category": "browser-testing",
+      "source": "bolt-framework-v2/.boltf/available-skills/browser-testing/playwright-comprehensive",
+      "description": "Comprehensive Playwright browser automation for E2E testing, general browser automation, and local webapp testing. Covers Page Object Model, fixtures, Aspire integration, dev server detection, responsive design validation, and complete test orchestration.",
+      "has_assets": true
+    },
+    {
+      "name": "document-api-contracts-doc",
+      "family": "stack",
+      "category": "document",
+      "source": "bolt-framework-v2/.boltf/available-skills/document/api-contracts-doc",
+      "description": "Documenta contratos de API REST extrayendo endpoints, schemas y ejemplos directamente desde controllers ASP.NET Core (.NET). SIEMPRE usar cuando el usuario mencione: documentar API, generar OpenAPI, crear docs de endpoints, API contracts, swagger docs, documentar controllers, generar especificación de API, request/response schemas. Produce archivos Markdown listos para `docs/api/` y puede generar YAML OpenAPI 3.0.",
+      "has_assets": true
+    },
+    {
+      "name": "document-architect-diagramer",
+      "family": "stack",
+      "category": "document",
+      "source": "bolt-framework-v2/.boltf/available-skills/document/architect-diagramer",
+      "description": "Create architecture, application, flow diagrams and any other diagram included in the different documentation markdowns.",
+      "has_assets": false
+    },
+    {
+      "name": "document-mermaid-creator",
+      "family": "stack",
+      "category": "document",
+      "source": "bolt-framework-v2/.boltf/available-skills/document/mermaid-creator",
+      "description": "Create Mermaid diagrams for technical documentation, system design, and data modeling. ALWAYS use when the user asks to create, draw, visualize, diagram, or document anything — flowcharts, sequence diagrams, class diagrams, state diagrams, ER diagrams, Gantt charts, git graphs, mindmaps, C4 architecture diagrams, user journeys, timelines, or quadrant charts. Also trigger when asked to 'add a diagram', 'make this visual', 'show the flow', 'document the architecture', 'draw the data model', 'show module status', 'create a diagram from this', or convert a diagram to SVG. Use even when the user doesn't say 'Mermaid' — whenever a diagram would help communicate information.",
+      "has_assets": true
+    },
+    {
+      "name": "document-planning-with-files",
+      "family": "stack",
+      "category": "document",
+      "source": "bolt-framework-v2/.boltf/available-skills/document/planning-with-files",
+      "description": "Transforms workflow to use Manus-style persistent markdown files for planning, progress tracking, and knowledge storage. Use when starting complex tasks, multi-step projects, research tasks, or when the user mentions planning, organizing work, tracking progress, or wants structured output.",
+      "has_assets": true
+    },
+    {
+      "name": "document-user-journey-doc",
+      "family": "stack",
+      "category": "document",
+      "source": "bolt-framework-v2/.boltf/available-skills/document/user-journey-doc",
+      "description": "Documenta user journeys y personas de usuario produciendo narrativa estructurada y diagramas Mermaid journey. SIEMPRE usar cuando el usuario mencione: user journey, flujo de usuario, viaje del usuario, mapa de experiencia, customer journey, personas, perfil de usuario, documentar cómo usa el sistema, touchpoints, interacciones de usuario, experiencia de usuario funcional. Produce archivos en `docs/functional/user-journeys/` y `docs/functional/personas.md`.",
+      "has_assets": true
+    },
+    {
+      "name": "dotnet-backend-backend-testing-dotnet",
+      "family": "stack",
+      "category": "dotnet-backend",
+      "source": "bolt-framework-v2/.boltf/available-skills/dotnet-backend/backend-testing-dotnet",
+      "description": "Unit tests and architecture tests for .NET backends. Use for xUnit, FluentAssertions, Moq patterns, CQRS handler testing (ICommandHandler/IQueryHandler — no MediatR), test data builders, and architecture enforcement with NetArchTest (MicroserviceConfig pattern). For integration tests (DatabaseFixture, SQL Server, Respawn) and E2E tests use the integration-e2e-testing skill.",
+      "has_assets": true
+    },
+    {
+      "name": "dotnet-backend-patterns",
+      "family": "stack",
+      "category": "dotnet-backend",
+      "source": "bolt-framework-v2/.boltf/available-skills/dotnet-backend/dotnet-backend-patterns",
+      "description": "Master C# backend development with Clean Architecture, dependency injection, async/await patterns, Entity Framework Core, Dapper, Result pattern, and SOLID principles. Use for .NET APIs, domain logic, data access layers, or service implementations. Triggers => \"C# backend\", \".NET backend\", \"dependency injection\", \"async programming\", \"EF Core\", \"Entity Framework\", \"clean architecture\", \"backend patterns .NET\", \"service layer\", \"repository pattern\", \"SOLID\". ALWAYS use for .NET backend architecture questions.",
+      "has_assets": true
+    },
+    {
+      "name": "frontend-senior-frontend",
+      "family": "stack",
+      "category": "frontend",
+      "source": "bolt-framework-v2/.boltf/available-skills/frontend/senior-frontend",
+      "description": "Comprehensive frontend development skill for building modern, performant web applications using ReactJS, NextJS, TypeScript, Tailwind CSS. Includes component scaffolding, performance optimization, bundle analysis, and UI best practices. Use when developing frontend features, optimizing performance, implementing UI/UX designs, managing state, or reviewing frontend code.",
+      "has_assets": true
+    },
+    {
+      "name": "functional-tests-gherkin-reqnroll",
+      "family": "stack",
+      "category": "functional-tests",
+      "source": "bolt-framework-v2/.boltf/available-skills/functional-tests/gherkin-reqnroll",
+      "description": "BDD with Gherkin syntax and Reqnroll for .NET acceptance testing",
+      "has_assets": true
+    },
+    {
+      "name": "functional-tests-integration-e2e-testing",
+      "family": "stack",
+      "category": "functional-tests",
+      "source": "bolt-framework-v2/.boltf/available-skills/functional-tests/integration-e2e-testing",
+      "description": "Comprehensive integration and E2E testing with Playwright, Aspire, Testcontainers and Respawn for .NET. Use when writing integration tests, E2E tests, database tests, or any test requiring real infrastructure.",
+      "has_assets": true
+    },
+    {
+      "name": "functional-tests-playwright-e2e",
+      "family": "stack",
+      "category": "functional-tests",
+      "source": "bolt-framework-v2/.boltf/available-skills/functional-tests/playwright-e2e",
+      "description": "Playwright E2E testing patterns: Page Object Model, locators, assertions, visual regression, accessibility, and CI setup. For database reset between tests and Playwright tag taxonomy (@smoke, @regression, @integration) see the integration-e2e-testing skill.",
+      "has_assets": true
+    },
+    {
+      "name": "github-actions-templates",
+      "family": "stack",
+      "category": "github",
+      "source": "bolt-framework-v2/.boltf/available-skills/github/github-actions-templates",
+      "description": "Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use when setting up CI/CD with GitHub Actions, automating development workflows, or creating reusable workflow templates.",
+      "has_assets": false
+    },
+    {
+      "name": "github-gh-fix-ci",
+      "family": "stack",
+      "category": "github",
+      "source": "bolt-framework-v2/.boltf/available-skills/github/gh-fix-ci",
+      "description": "Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, then create a fix plan and implement after user approval. Use when a user asks to debug or fix failing PR CI/CD checks on GitHub Actions and wants a plan + code changes; for external checks (e.g., Buildkite), only report the details URL and mark them out of scope.",
+      "has_assets": false
+    },
+    {
+      "name": "github-git-branch-manager",
+      "family": "stack",
+      "category": "github",
+      "source": "bolt-framework-v2/.boltf/available-skills/github/git-branch-manager",
+      "description": "Manage Git and GitHub workflows using MCP tools. Create, delete, and manage branches following Bolt Framework naming conventions (feature/[name], feature/[name]/bolt-[N]). Handle commits, pull requests, labels, and merges. Use when creating branch, managing branches, git workflow, checkout, merge, rebase, push, pull, creating PR, merging PR, branch operations, Bolt branch pattern.",
+      "has_assets": true
+    },
+    {
+      "name": "github-issue-creator",
+      "family": "stack",
+      "category": "github",
+      "source": "bolt-framework-v2/.boltf/available-skills/github/github-issue-creator",
+      "description": "Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue. Supports images/GIFs for visual evidence.",
+      "has_assets": true
+    },
+    {
+      "name": "github-issues",
+      "family": "stack",
+      "category": "github",
+      "source": "bolt-framework-v2/.boltf/available-skills/github/github-issues",
+      "description": "Create, update, and manage GitHub issues using MCP tools. Use this skill when users want to create bug reports, feature requests, or task issues, update existing issues, add labels/assignees/milestones, or manage issue workflows. Triggers on requests like 'create an issue', 'file a bug', 'request a feature', 'update issue X', or any GitHub issue management task.",
+      "has_assets": true
+    },
+    {
+      "name": "github-workflows",
+      "family": "stack",
+      "category": "github",
+      "source": "bolt-framework-v2/.boltf/available-skills/github/github-workflows",
+      "description": "Create, update, and manage GitHub workflows and GitHub Actions using MCP tools. Use this skill when users want to create or update GitHub workflows, or create Status Checks for a commit to pass. Triggers on requests like \"create a new GitHub Workflow\", \"create a Status Check\", \"update the CI workfflow\", or any GitHub Actions management task.",
+      "has_assets": false
+    },
+    {
+      "name": "senior-devops",
+      "family": "stack",
+      "category": "skill-senior-devops",
+      "source": "bolt-framework-v2/.boltf/available-skills/skill-senior-devops",
+      "description": "Comprehensive DevOps for CI/CD, infrastructure automation (Terraform, Bicep), containerization (Docker, Kubernetes), and cloud platforms (AWS, GCP, Azure). Use when setting up pipelines (GitHub Actions, Azure DevOps), deploying applications, managing infrastructure as code, implementing monitoring (Prometheus, Grafana), or optimizing deployments. Triggers => \"CI/CD\", \"pipeline\", \"Terraform\", \"Kubernetes\", \"Docker\", \"deploy\", \"infrastructure as code\", \"IaC\", \"DevOps automation\", \"container orchestration\", \"cloud infrastructure\".",
+      "has_assets": true
+    },
+    {
+      "name": "tdd-comprehensive",
+      "family": "stack",
+      "category": "tdd",
+      "source": "bolt-framework-v2/.boltf/available-skills/tdd/tdd-comprehensive",
+      "description": "Test-Driven Development (TDD) with Red-Green-Refactor cycle, strict test-first discipline, unit testing workflow, coverage requirements, failing test patterns, and comprehensive testing strategy. Use when implementing test driven development, writing tests before code, red green refactor cycle, test first approach, ensuring code quality through comprehensive test coverage, or enforcing TDD workflow discipline.",
+      "has_assets": true
+    },
+    {
+      "name": "ui-common-frontend-design",
+      "family": "stack",
+      "category": "ui-common",
+      "source": "bolt-framework-v2/.boltf/available-skills/ui-common/frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.",
+      "has_assets": false
+    },
+    {
+      "name": "ui-common-tailwind-design-system",
+      "family": "stack",
+      "category": "ui-common",
+      "source": "bolt-framework-v2/.boltf/available-skills/ui-common/tailwind-design-system",
+      "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.",
+      "has_assets": true
+    },
+    {
+      "name": "ui-common-web-design-reviewer",
+      "family": "stack",
+      "category": "ui-common",
+      "source": "bolt-framework-v2/.boltf/available-skills/ui-common/web-design-reviewer",
+      "description": "This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like \"review website design\", \"check the UI\", \"fix the layout\", \"find design problems\". Detects issues with responsive design, accessibility, visual consistency, and layout breakage, then performs fixes at the source code level.'",
+      "has_assets": true
+    },
+    {
+      "name": "vue-best-practices",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/vue-best-practices",
+      "description": "MUST be used for Vue.js tasks. Strongly recommends Composition API with `<script setup>` and TypeScript as the standard approach. Covers Vue 3, SSR, Volar, vue-tsc. Load for any Vue, .vue files, Vue Router, Pinia, or Vite with Vue work. ALWAYS use Composition API unless the project explicitly requires Options API.",
+      "has_assets": false
+    },
+    {
+      "name": "vue-create-adaptable-composable",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/create-adaptable-composable",
+      "description": "Create a library-grade Vue composable that accepts maybe-reactive inputs (MaybeRef / MaybeRefOrGetter) so callers can pass a plain value, ref, or getter. Normalize inputs with toValue()/toRef() inside reactive effects (watch/watchEffect) to keep behavior predictable and reactive. Use this skill when user asks for creating adaptable or reusable composables.",
+      "has_assets": false
+    },
+    {
+      "name": "vue-jsx-best-practices",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/vue-jsx-best-practices",
+      "description": "Vue JSX best practices and differences from React JSX.",
+      "has_assets": false
+    },
+    {
+      "name": "vue-options-api-best-practices",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/vue-options-api-best-practices",
+      "description": "Vue 3 Options API style with data(), methods, computed, this context, and lifecycle hooks. Use ONLY when maintaining legacy Vue code or when project explicitly requires Options API. Triggers => \"Options API\", \"data()\", \"methods:\", \"this.\", \"Vue 2 style\", \"legacy Vue\", \"computed properties Options\", \"mixins\", \"Options API Vue\". DO NOT USE FOR new Vue 3 code - prefer Composition API (see vue-best-practices).",
+      "has_assets": false
+    },
+    {
+      "name": "vue-pinia-best-practices",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/vue-pinia-best-practices",
+      "description": "Pinia state management for Vue 3 with stores, actions, getters, reactivity gotchas (destructuring, method binding), and setup store patterns (getActivePinia errors). Vuex successor recommended for all new Vue 3 projects. Use for global state, shared data, or store patterns. Triggers => \"Pinia\", \"Vuex alternative\", \"Vue state management\", \"store\", \"defineStore\", \"Pinia actions\", \"getActivePinia\", \"destructure store\", \"Pinia reactivity\", \"shared state Vue\".",
+      "has_assets": false
+    },
+    {
+      "name": "vue-router-best-practices",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/vue-router-best-practices",
+      "description": "Vue Router 4 patterns for routing, navigation guards (beforeEach, beforeEnter, beforeRouteEnter), route params, dynamic routes, and route-component lifecycle. Use when implementing navigation, protecting routes, handling route transitions, or configuring Vue Router. Triggers => \"Vue Router\", \"navigation guard\", \"beforeEach\", \"route param\", \"router-link\", \"router-view\", \"dynamic routing Vue\", \"protect route\", \"route transition\", \"router lifecycle\".",
+      "has_assets": false
+    },
+    {
+      "name": "vue-testing-best-practices",
+      "family": "stack",
+      "category": "vue",
+      "source": "bolt-framework-v2/.boltf/available-skills/vue/vue-testing-best-practices",
+      "description": "Vue.js testing with Vitest, Vue Test Utils, component testing, mocking, testing patterns, and Playwright for E2E. ALWAYS use for Vue component tests, Vitest setup, mocking composables, testing emits/props, or E2E with Playwright. Triggers => \"test Vue component\", \"Vitest\", \"Vue Test Utils\", \"@testing-library/vue\", \"mock composable\", \"test emits\", \"test props\", \"Vue E2E\", \"component testing Vue\", \"Vitest setup\".",
+      "has_assets": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "bolt-skills": {
+    "type": "http",
+    "url": "https://boltf-svc.thankfulhill-4288b2be.northcentralus.azurecontainerapps.io/mcp",
+    "headers": {
+      "Authorization": "Bearer ${BOLTF_TOKEN}"
+    },
+    "_nota": "BOLTF_TOKEN es el access_token RS256 del USUARIO, obtenido por Device Code contra Keycloak (cliente publico boltf-cli-device, usuario 'test'). Ejecuta primero el login: plugin/login/boltf-login.ps1 (o .sh). En produccion Copilot CLI hace OAuth 2.1+PKCE contra Keycloak/Entra y no viaja token estatico. PoC local: http://127.0.0.1:8300/mcp."
+  }
+}

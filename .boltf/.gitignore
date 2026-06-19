@@ -1,0 +1,5 @@
+# build/ artefactos de compilacion del motor Rust (no versionar)
+engine/target/
+bin/
+# token de licencia (secreto) si se copia aqui
+*token*.txt

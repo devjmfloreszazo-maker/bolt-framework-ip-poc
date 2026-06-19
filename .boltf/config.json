@@ -1,0 +1,5 @@
+{
+  "_nota": "Config del motor boltf. El binario lee este fichero por defecto desde .boltf/config.json. 'service' es el endpoint MCP del servicio boltf; 'tokenFile' es el JWT de licencia (login de Keycloak). Override con flags --service/--token o env BOLTF_SERVICE/BOLTF_TOKEN.",
+  "service": "https://boltf-svc.thankfulhill-4288b2be.northcentralus.azurecontainerapps.io/mcp",
+  "tokenFile": ".boltf-token.txt"
+}

@@ -1,0 +1,43 @@
+# --- Estado generado en runtime (auditoría y copias watermarkeadas) ---
+state/*.jsonl
+state/leaked-copy.md
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- Python (entorno del despliegue de Foundry) ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Secretos / configuración local (NUNCA commitear) ---
+.env
+.env.*
+*.local
+*.secret
+*.pem
+*.key
+.kc-admin-pw.txt
+
+# --- Salidas de build / IaC ---
+build-errors.txt
+*.arm.json
+.bicep/
+
+# --- Azure / azd ---
+.azure/
+
+# --- Sistema operativo y editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.boltf-token.txt
+
+# MCP config con token incrustado (PoC, NUNCA commitear)
+.vscode/mcp.json

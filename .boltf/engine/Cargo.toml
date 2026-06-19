@@ -1,0 +1,32 @@
+# Bolt Framework — motor de determinismo (binario Rust)
+#
+# `boltf` es el binario nativo que conduce la maquinaria de Bolt de forma
+# DETERMINISTA: lee el token de licencia, llama al servicio MCP (tools/call),
+# y escribe los artefactos en el repo. El cerebro (agentes) vive en Foundry;
+# este binario son las "manos" (I/O del cliente).
+[package]
+name = "boltf"
+version = "0.1.0"
+edition = "2021"
+description = "Bolt Framework deterministic engine: drives the MCP/A2A pipeline and writes artifacts."
+license = "MIT"
+
+[[bin]]
+name = "boltf"
+path = "src/main.rs"
+
+[dependencies]
+# Cliente HTTP bloqueante. Usamos native-tls (SChannel en Windows = TLS del SO,
+# sin OpenSSL ni compilador C; en Linux/macOS usa la TLS nativa del sistema).
+# Esto evita ring/aws-lc-rs (que requieren un toolchain C) y permite compilar el
+# binario con el toolchain GNU autocontenido de rustup, sin Visual Studio.
+ureq = { version = "2", default-features = false, features = ["json", "native-tls"] }
+native-tls = "0.2"
+serde_json = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+panic = "abort"
+codegen-units = 1

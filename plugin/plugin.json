@@ -1,0 +1,11 @@
+{
+  "name": "boltf-secure",
+  "version": "0.1.0",
+  "description": "Acceso en sesion a las skills y agentes de Bolt Framework (Avanade). Requiere login del usuario (Device Code). NO incluye skills ni definiciones de agente: se sirven en sesion desde el servicio autenticado de Avanade, bajo licencia. Nada se escribe en .boltf del repo; los artefactos generados (constitution, ADRs, src) si se escriben en el repo del cliente.",
+  "publisher": "Avanade",
+  "license": "BUSL-1.1 + Commercial",
+  "mcpServers": ["mcp-servers/bolt-skills.json"],
+  "skills": [],
+  "agents": [],
+  "_nota_ip": "skills:[] y agents:[] a proposito. Lo valioso no viaja como fichero en el repo del cliente: las skills se sirven en memoria por el servicio MCP autenticado y la definicion del agente joya nunca sale de Foundry (se delega por A2A y vuelve solo el trabajo)."
+}

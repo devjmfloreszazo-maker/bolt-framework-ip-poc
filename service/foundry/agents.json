@@ -1,0 +1,303 @@
+{
+  "_nota": "Manifiesto de agentes JOYA desplegados en Azure AI Foundry. Cada definicion (file) se sube a Foundry y NUNCA se entrega al cliente: el servicio MCP delega por la Responses API y devuelve solo el trabajo hecho. Topologia jerarquica: 1 orquestador maestro -> 7 sub-orquestadores de fase -> 32 especialistas (ADLC completo de Bolt Framework v2).",
+  "_topologia": "master(bolt-framework) detecta FASE y delega al sub-orquestador; el sub-orquestador detecta el paso interno y delega al especialista; el especialista genera el artefacto.",
+  "agents": [
+    {
+      "name": "bolt-framework",
+      "foundry": "bolt-framework-orchestrator",
+      "file": "bolt-framework-orchestrator.agent.md",
+      "desc": "Orquestador MAESTRO del ciclo de vida (ADLC): detecta la fase y delega al sub-orquestador de fase.",
+      "orchestrator": true,
+      "phase": "*"
+    },
+
+    {
+      "name": "bolt-solutioning",
+      "foundry": "bolt-solutioning-orchestrator",
+      "file": "bolt-solutioning-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase SOLUTIONING (viabilidad previa): researcher -> clarify -> alignment.",
+      "sub_orchestrator": true,
+      "phase": "SOLUTIONING"
+    },
+    {
+      "name": "bolt-inception",
+      "foundry": "bolt-inception-orchestrator",
+      "file": "bolt-inception-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase INCEPTION: constitution -> provisioner -> templates.",
+      "sub_orchestrator": true,
+      "phase": "INCEPTION"
+    },
+    {
+      "name": "bolt-discovery",
+      "foundry": "bolt-discovery-orchestrator",
+      "file": "bolt-discovery-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase DISCOVERY: feature -> specify -> ddd -> architect -> adr -> plan -> tasks.",
+      "sub_orchestrator": true,
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-construction",
+      "foundry": "bolt-construction-orchestrator",
+      "file": "bolt-construction-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase CONSTRUCTION (ciclo Bolt): micro-iterator -> testing -> implement -> review -> security -> analyze.",
+      "sub_orchestrator": true,
+      "phase": "CONSTRUCTION"
+    },
+    {
+      "name": "bolt-transition",
+      "foundry": "bolt-transition-orchestrator",
+      "file": "bolt-transition-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase TRANSITION: cicd -> docs -> release.",
+      "sub_orchestrator": true,
+      "phase": "TRANSITION"
+    },
+    {
+      "name": "bolt-production",
+      "foundry": "bolt-production-orchestrator",
+      "file": "bolt-production-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase PRODUCTION: monitoring -> ops -> status -> improve -> postmortem.",
+      "sub_orchestrator": true,
+      "phase": "PRODUCTION"
+    },
+    {
+      "name": "bolt-retirement",
+      "foundry": "bolt-retirement-orchestrator",
+      "file": "bolt-retirement-orchestrator.agent.md",
+      "desc": "Sub-orquestador de la fase RETIREMENT: retire.",
+      "sub_orchestrator": true,
+      "phase": "RETIREMENT"
+    },
+
+    {
+      "name": "bolt-researcher",
+      "foundry": "bolt-researcher-agent",
+      "file": "bolt-researcher.agent.md",
+      "desc": "Investiga tecnologias, patrones y restricciones; sintetiza hallazgos (solutioning/research.md).",
+      "phase": "SOLUTIONING"
+    },
+    {
+      "name": "bolt-clarify",
+      "foundry": "bolt-clarify-agent",
+      "file": "bolt-clarify.agent.md",
+      "desc": "Resuelve ambiguedades con preguntas estructuradas y asunciones por defecto.",
+      "phase": "SOLUTIONING"
+    },
+    {
+      "name": "bolt-alignment",
+      "foundry": "bolt-alignment-agent",
+      "file": "bolt-alignment.agent.md",
+      "desc": "Valida alineamiento negocio<->tecnico y emite GO/NO-GO (solutioning/feasibility.md).",
+      "phase": "SOLUTIONING"
+    },
+
+    {
+      "name": "bolt-constitution",
+      "foundry": "bolt-constitution-agent",
+      "file": "bolt-constitution.agent.md",
+      "desc": "Genera/refina la constitution del proyecto (.boltf/memory/constitution.md).",
+      "phase": "INCEPTION"
+    },
+    {
+      "name": "bolt-provisioner",
+      "foundry": "bolt-provisioner-agent",
+      "file": "bolt-provisioner.agent.md",
+      "desc": "Selecciona skills/recursos segun el stack y emite el informe de provisioning.",
+      "phase": "INCEPTION"
+    },
+    {
+      "name": "bolt-templates",
+      "foundry": "bolt-templates-agent",
+      "file": "bolt-templates.agent.md",
+      "desc": "Genera plantillas base del proyecto coherentes con la constitution.",
+      "phase": "INCEPTION"
+    },
+
+    {
+      "name": "bolt-feature",
+      "foundry": "bolt-feature-agent",
+      "file": "bolt-feature.agent.md",
+      "desc": "Define la feature: historias, criterios de aceptacion y alcance.",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-specify",
+      "foundry": "bolt-specify-agent",
+      "file": "bolt-specify.agent.md",
+      "desc": "Formaliza la especificacion (RF/RNF, trazabilidad, prioridad MoSCoW).",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-ddd",
+      "foundry": "bolt-ddd-agent",
+      "file": "bolt-ddd.agent.md",
+      "desc": "Modela dominio: bounded contexts, agregados, eventos, lenguaje ubicuo.",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-usecase",
+      "foundry": "bolt-usecase-agent",
+      "file": "bolt-usecase.agent.md",
+      "desc": "Detalla casos de uso con actores y flujos principales/alternativos.",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-gherkin",
+      "foundry": "bolt-gherkin-agent",
+      "file": "bolt-gherkin.agent.md",
+      "desc": "Genera escenarios BDD en Gherkin a partir de criterios de aceptacion.",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-architect",
+      "foundry": "bolt-architect-agent",
+      "file": "bolt-architect.agent.md",
+      "desc": "Traduce el dominio en arquitectura tecnica (docs/architecture/).",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-adr",
+      "foundry": "bolt-adr-agent",
+      "file": "bolt-adr.agent.md",
+      "desc": "Registra decisiones de arquitectura en formato MADR (docs/adr/).",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-deps",
+      "foundry": "bolt-deps-agent",
+      "file": "bolt-deps.agent.md",
+      "desc": "Analiza dependencias tecnicas y entre tareas; recomienda orden.",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-plan",
+      "foundry": "bolt-plan-agent",
+      "file": "bolt-plan.agent.md",
+      "desc": "Convierte specs en plan tecnico de implementacion.",
+      "phase": "DISCOVERY"
+    },
+    {
+      "name": "bolt-tasks",
+      "foundry": "bolt-tasks-agent",
+      "file": "bolt-tasks.agent.md",
+      "desc": "Descompone el plan en tareas accionables (Bolts).",
+      "phase": "DISCOVERY"
+    },
+
+    {
+      "name": "bolt-micro-iterator",
+      "foundry": "bolt-micro-iterator-agent",
+      "file": "bolt-micro-iterator.agent.md",
+      "desc": "Descompone una tarea en micro-iteraciones (ciclo Bolt) seguras.",
+      "phase": "CONSTRUCTION"
+    },
+    {
+      "name": "bolt-testing",
+      "foundry": "bolt-testing-agent",
+      "file": "bolt-testing.agent.md",
+      "desc": "Diseña la estrategia y genera tests (TDD/BDD) con quality gates.",
+      "phase": "CONSTRUCTION"
+    },
+    {
+      "name": "bolt-implement",
+      "foundry": "bolt-implement-agent",
+      "file": "bolt-implement.agent.md",
+      "desc": "Implementa codigo siguiendo specs y constitution con quality gates (src/).",
+      "phase": "CONSTRUCTION"
+    },
+    {
+      "name": "bolt-review",
+      "foundry": "bolt-review-agent",
+      "file": "bolt-review.agent.md",
+      "desc": "Revisa calidad, arquitectura y cumplimiento del cambio.",
+      "phase": "CONSTRUCTION"
+    },
+    {
+      "name": "bolt-security",
+      "foundry": "bolt-security-agent",
+      "file": "bolt-security.agent.md",
+      "desc": "Refuerza seguridad y cumplimiento (OWASP Top 10).",
+      "phase": "CONSTRUCTION"
+    },
+    {
+      "name": "bolt-analyze",
+      "foundry": "bolt-analyze-agent",
+      "file": "bolt-analyze.agent.md",
+      "desc": "Detecta inconsistencias entre constitution/spec/codigo/tests.",
+      "phase": "CONSTRUCTION"
+    },
+
+    {
+      "name": "bolt-cicd",
+      "foundry": "bolt-cicd-agent",
+      "file": "bolt-cicd.agent.md",
+      "desc": "Automatiza pipelines de entrega con quality y security gates.",
+      "phase": "TRANSITION"
+    },
+    {
+      "name": "bolt-docs",
+      "foundry": "bolt-docs-agent",
+      "file": "bolt-docs.agent.md",
+      "desc": "Mantiene documentacion viva (tecnica, usuario, entrega).",
+      "phase": "TRANSITION"
+    },
+    {
+      "name": "bolt-release",
+      "foundry": "bolt-release-agent",
+      "file": "bolt-release.agent.md",
+      "desc": "Orquesta releases controlados (semver, notas, rollback).",
+      "phase": "TRANSITION"
+    },
+
+    {
+      "name": "bolt-monitoring",
+      "foundry": "bolt-monitoring-agent",
+      "file": "bolt-monitoring.agent.md",
+      "desc": "Define observabilidad: metricas, SLOs y alertas (docs/ops/).",
+      "phase": "PRODUCTION"
+    },
+    {
+      "name": "bolt-ops",
+      "foundry": "bolt-ops-agent",
+      "file": "bolt-ops.agent.md",
+      "desc": "Gestiona operaciones e incidentes (runbooks, on-call).",
+      "phase": "PRODUCTION"
+    },
+    {
+      "name": "bolt-status",
+      "foundry": "bolt-status-agent",
+      "file": "bolt-status.agent.md",
+      "desc": "Reporta estado ejecutivo del proyecto.",
+      "phase": "PRODUCTION"
+    },
+    {
+      "name": "bolt-improve",
+      "foundry": "bolt-improve-agent",
+      "file": "bolt-improve.agent.md",
+      "desc": "Propone mejora continua priorizada por impacto/esfuerzo.",
+      "phase": "PRODUCTION"
+    },
+    {
+      "name": "bolt-postmortem",
+      "foundry": "bolt-postmortem-agent",
+      "file": "bolt-postmortem.agent.md",
+      "desc": "Documenta aprendizaje de incidentes (blameless).",
+      "phase": "PRODUCTION"
+    },
+
+    {
+      "name": "bolt-retire",
+      "foundry": "bolt-retire-agent",
+      "file": "bolt-retire.agent.md",
+      "desc": "Planifica retiro y archivado controlado del sistema.",
+      "phase": "RETIREMENT"
+    },
+
+    {
+      "name": "bolt-skill-creator",
+      "foundry": "bolt-skill-creator-agent",
+      "file": "bolt-skill-creator.agent.md",
+      "desc": "Crea y mejora skills de Copilot (transversal).",
+      "phase": "*"
+    }
+  ]
+}

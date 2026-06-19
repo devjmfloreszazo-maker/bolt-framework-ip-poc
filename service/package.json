@@ -1,0 +1,10 @@
+{
+  "name": "boltf-svc",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Servicio MCP boltf: delega tareas a los agentes de Foundry. Telemetria via Azure Monitor OpenTelemetry.",
+  "dependencies": {
+    "@azure/monitor-opentelemetry": "^1.9.0"
+  }
+}

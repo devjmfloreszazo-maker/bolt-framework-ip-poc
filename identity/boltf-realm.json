@@ -1,0 +1,120 @@
+{
+  "realm": "boltf",
+  "enabled": true,
+  "accessTokenLifespan": 1800,
+  "clientScopes": [
+    {
+      "name": "boltf:skills",
+      "protocol": "openid-connect",
+      "description": "Acceso a las skills/agentes de Bolt servidos en sesion",
+      "attributes": { "include.in.token.scope": "true", "display.on.consent.screen": "false" }
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "boltf-cli",
+      "name": "Bolt Framework CLI (licenciatario)",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "boltf-poc-secret",
+      "standardFlowEnabled": false,
+      "serviceAccountsEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "defaultClientScopes": ["boltf:skills"],
+      "attributes": { "access.token.signed.response.alg": "RS256" },
+      "protocolMappers": [
+        {
+          "name": "audience-boltf-skills",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "config": {
+            "included.custom.audience": "boltf-skills",
+            "access.token.claim": "true"
+          }
+        },
+        {
+          "name": "licensee-name",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-hardcoded-claim-mapper",
+          "config": {
+            "claim.name": "licensee",
+            "claim.value": "ACME Corp",
+            "access.token.claim": "true",
+            "jsonType.label": "String"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "boltf-cli-device",
+      "name": "Bolt Framework CLI (Device Code / usuario)",
+      "description": "Cliente publico para login interactivo del usuario via Device Authorization Grant.",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": false,
+      "defaultClientScopes": ["boltf:skills"],
+      "attributes": {
+        "access.token.signed.response.alg": "RS256",
+        "oauth2.device.authorization.grant.enabled": "true"
+      },
+      "protocolMappers": [
+        {
+          "name": "audience-boltf-skills",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "config": {
+            "included.custom.audience": "boltf-skills",
+            "access.token.claim": "true"
+          }
+        },
+        {
+          "name": "licensee-from-user",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-attribute-mapper",
+          "config": {
+            "user.attribute": "licensee",
+            "claim.name": "licensee",
+            "access.token.claim": "true",
+            "jsonType.label": "String"
+          }
+        },
+        {
+          "name": "realm-roles",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-realm-role-mapper",
+          "config": {
+            "claim.name": "realm_roles",
+            "access.token.claim": "true",
+            "multivalued": "true",
+            "jsonType.label": "String"
+          }
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "realm": [
+      {
+        "name": "boltf-user",
+        "description": "Usuario licenciado: acceso a todas las tools de skills y agentes Bolt."
+      }
+    ]
+  },
+  "users": [
+    {
+      "username": "test",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "test@acme.example",
+      "firstName": "Test",
+      "lastName": "Licensee",
+      "attributes": { "licensee": ["ACME Corp"] },
+      "credentials": [
+        { "type": "password", "value": "boltf-test-pass", "temporary": false }
+      ],
+      "realmRoles": ["boltf-user"]
+    }
+  ]
+}
